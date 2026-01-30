@@ -1,5 +1,6 @@
 # Customer_behavior_analysis
-data analytics project showcasing customer behavior analysis using python,sql,power BI
+A data analytics project that explores and visualizes customer shopping behavior 
+using Python for data processing, SQL for data extraction, and Power BI for interactive dashboarding and insights.
 # Customer Behavior Dashboard
 ## 📊 Project Overview
 This project is a Customer Behavior Analysis Dashboard that shows insights about customer purchases, revenue, and sales patterns.
